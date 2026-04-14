@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>NFT Card</title>
+</head>
+
+<body class="bg-blue-900 h-screen flex items-center justify-center">
+
+    <script>
+
+        const container = document.createElement("div");
+        container.className = "w-80 bg-blue-950 rounded-xl";
+
+        const img = document.createElement("img");
+        img.src = "image-equilibrium.jpg";
+        img.className = "w-64 m-6 rounded-xl";
+
+        const text = document.createElement("div");
+        text.className = "px-6 flex flex-col gap-2";
+
+        const title = document.createElement("h1");
+        title.textContent = "Equilibrium #3429";
+        title.className = "text-white text-xl font-bold";
+
+        const desc = document.createElement("p");
+        desc.textContent = "Our Equilibrium collection promotes balance and calm.";
+        desc.className = "text-gray-300";
+
+        const row = document.createElement("div");
+        row.className = "flex justify-between mt-2";
+
+        const price = document.createElement("h3");
+        price.textContent = "0.041 ETH";
+        price.className = "text-green-400 font-bold";
+
+        const time = document.createElement("span");
+        time.textContent = "3 days left";
+        time.className = "text-gray-300";
+
+        row.append(price, time);
+
+        const creator = document.createElement("div");
+        creator.className = "flex items-center gap-3 p-6";
+
+        const avatar = document.createElement("img");
+        avatar.src = "image-avatar.png";
+        avatar.className = "w-8";
+
+        const creatorText = document.createElement("p");
+        creatorText.innerHTML = `<span class="text-gray-400">Creation of</span> <span class="text-white font-bold">Jules Wyvern</span>`;
+
+        text.append(title, desc, row);
+        creator.append(avatar, creatorText);
+        container.append(img, text, creator);
+
+        document.body.append(container);
+    </script>
+</body>
+
+</html>
